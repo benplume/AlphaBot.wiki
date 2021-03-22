@@ -1,0 +1,22 @@
+*Please review the below information, as it may provide an answer to your inquiry:*
+
+NHSN has received an unprecedented number of inquiries since the release of the COVID-19 Modules and the Centers for Medicare and Medicaid’s (CMS’) reporting requirements.  We are making every effort to respond to every question in the shortest timeframe possible, but given the surge in volume, we are currently unable to provide support over the phone via the CDC Secure Access Management Services (SAMS) help desk.
+
+Please review the below table for quick answers to some frequently asked questions to the NHSN Help Desk:
+
+| *FAQ* | *NHSN Response* |
+|I need a temporary enrollment number to enroll my facility.| Please contact [[mailto:NHSNEnrollment@cdc.gov][NHSNEnrollment@cdc.gov]]|
+|I need to change email address in NHSN.| Please review guidance: [[https://www.cdc.gov/nhsn/pdfs/gen-support/edit-email-sams-facility-508.pdf][https://www.cdc.gov/nhsn/pdfs/gen-support/edit-email-sams-facility-508.pdf]]|
+|I need to change email address in SAMS.| Please review guidance: [[https://www.cdc.gov/nhsn/pdfs/gen-support/edit-email-sams-facility-508.pdf][https://www.cdc.gov/nhsn/pdfs/gen-support/edit-email-sams-facility-508.pdf]]|
+|I have registered in SAMS and have been added to the facility, but I still do not have access to my NHSN facility.| Please confirm that the emails in SAMS and your NHSN facility are identical and do not contain any typos. The emails must be identical for you have access to NHSN. Please refer to the guidance here to update your email: https://www.cdc.gov/nhsn/pdfs/gen-support/edit-email-sams-facility-508.pdf|
+|I need to reassign the NHSN Facility Administrator.| *LTCF*: https://www.cdc.gov/nhsn/pdfs/covid19/ltcf/reassign-fa-508.pdf *Dialysis*: https://www.cdc.gov/nhsn/pdfs/covid19/dialysis/reassign-fa-508.pdf |
+|I need to add an additional user to my facility.| *LTCF*: https://www.cdc.gov/nhsn/pdfs/covid19/ltcf/add-user-508.pdf *Dialysis*: https://www.cdc.gov/nhsn/pdfs/covid19/dialysis/add-user-508.pdf |
+|I need to view the recording or slides of a webinar training.| Please select the “Training” option on the following web pages: *LTCF*: https://www.cdc.gov/nhsn/ltc/covid19/index.html *Dialysis*: https://www.cdc.gov/nhsn/dialysis/covid19/index.html |
+|I have not received my SAMS invite.| Please check your junk mail or spam folder. Look for an email with the subject line “SAMS Partner Portal – Identity Verification Request Form” from [[SAMS-no-reply@cdc.gov][SAMS-no-reply@cdc.gov]]. |
+
+*Long-term Care Facilities*
+
+* Please carefully review all guidance for SAMS Level 3 access: https://www.cdc.gov/nhsn/ltc/covid19/sams-access.html 
+* Please do not send multiple Level 3 access requests for the same NHSN user, as this may further delay response time. 
+
+
