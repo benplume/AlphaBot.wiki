@@ -9,14 +9,25 @@ Please review the below table for quick answers to some frequently asked questio
 |I need to change email address in NHSN.| Please review guidance: [[https://www.cdc.gov/nhsn/pdfs/gen-support/edit-email-sams-facility-508.pdf][https://www.cdc.gov/nhsn/pdfs/gen-support/edit-email-sams-facility-508.pdf]]|
 |I need to change email address in SAMS.| Please review guidance: [[https://www.cdc.gov/nhsn/pdfs/gen-support/edit-email-sams-facility-508.pdf][https://www.cdc.gov/nhsn/pdfs/gen-support/edit-email-sams-facility-508.pdf]]|
 |I have registered in SAMS and have been added to the facility, but I still do not have access to my NHSN facility.| Please confirm that the emails in SAMS and your NHSN facility are identical and do not contain any typos. The emails must be identical for you have access to NHSN. Please refer to the guidance here to update your email: https://www.cdc.gov/nhsn/pdfs/gen-support/edit-email-sams-facility-508.pdf|
-|I need to reassign the NHSN Facility Administrator.| *LTCF*: https://www.cdc.gov/nhsn/pdfs/covid19/ltcf/reassign-fa-508.pdf *Dialysis*: https://www.cdc.gov/nhsn/pdfs/covid19/dialysis/reassign-fa-508.pdf |
-|I need to add an additional user to my facility.| *LTCF*: https://www.cdc.gov/nhsn/pdfs/covid19/ltcf/add-user-508.pdf *Dialysis*: https://www.cdc.gov/nhsn/pdfs/covid19/dialysis/add-user-508.pdf |
-|I need to view the recording or slides of a webinar training.| Please select the “Training” option on the following web pages: *LTCF*: https://www.cdc.gov/nhsn/ltc/covid19/index.html *Dialysis*: https://www.cdc.gov/nhsn/dialysis/covid19/index.html |
+|I need to reassign the NHSN Facility Administrator.| *LTCF*: [[https://www.cdc.gov/nhsn/pdfs/covid19/ltcf/reassign-fa-508.pdf][https://www.cdc.gov/nhsn/pdfs/covid19/ltcf/reassign-fa-508.pdf]] *Dialysis*: [[https://www.cdc.gov/nhsn/pdfs/covid19/dialysis/reassign-fa-508.pdf][https://www.cdc.gov/nhsn/pdfs/covid19/dialysis/reassign-fa-508.pdf]] |
+|I need to add an additional user to my facility.| *LTCF*: [[https://www.cdc.gov/nhsn/pdfs/covid19/ltcf/add-user-508.pdf][https://www.cdc.gov/nhsn/pdfs/covid19/ltcf/add-user-508.pdf]] *Dialysis*: [[https://www.cdc.gov/nhsn/pdfs/covid19/dialysis/add-user-508.pdf][https://www.cdc.gov/nhsn/pdfs/covid19/dialysis/add-user-508.pdf]] |
+|I need to view the recording or slides of a webinar training.| Please select the “Training” option on the following web pages: *LTCF*: https://www.cdc.gov/nhsn/ltc/covid19/index.html *Dialysis*: [[https://www.cdc.gov/nhsn/dialysis/covid19/index.html][https://www.cdc.gov/nhsn/dialysis/covid19/index.html]] |
 |I have not received my SAMS invite.| Please check your junk mail or spam folder. Look for an email with the subject line “SAMS Partner Portal – Identity Verification Request Form” from [[SAMS-no-reply@cdc.gov][SAMS-no-reply@cdc.gov]]. |
 
 *Long-term Care Facilities*
 
-* Please carefully review all guidance for SAMS Level 3 access: https://www.cdc.gov/nhsn/ltc/covid19/sams-access.html 
-* Please do not send multiple Level 3 access requests for the same NHSN user, as this may further delay response time. 
+•	Please carefully review all guidance for SAMS Level 3 access: [[https://www.cdc.gov/nhsn/ltc/covid19/sams-access.html][https://www.cdc.gov/nhsn/ltc/covid19/sams-access.html]]
 
+•	Please do not send multiple Level 3 access requests for the same NHSN user, as this may further delay response time.
 
+*Dialysis Facilities*
+
+•	Facilities enrolling in the Dialysis COVID-19 Module will receive confirmation of completed registration within 24 hours of the required user response.  All other questions from dialysis facilities will be answered within 5-7 business days.
+
+The NHSN COVID-19 Module webpages have many informational resources such as facility enrollment steps, training opportunities, and guidance for health departments and other NHSN group users.  Please continue to send questions to the NHSN helpdesk at [[mailto:NHSN@cdc.gov][NHSN@cdc.gov]]. We thank you for your patience and understanding as we respond to your inquiries as quickly as possible.
+
+For all other topics, please allow 7-9 business days for a resolution requiring subject matter expertise, specifically data analysis or surveillance protocol interpretations.
+
+Information about the NHSN Help Desk can be found here: [[https://www.cdc.gov/nhsn/about-nhsn/helpdesk.html][https://www.cdc.gov/nhsn/about-nhsn/helpdesk.html]]
+
+You may contact the [[mailto:NHSN@cdc.gov][NHSN Helpdesk]] if you have questions regarding this ticket. When sending email communication, be sure to reference your ticket number in the subject line.
