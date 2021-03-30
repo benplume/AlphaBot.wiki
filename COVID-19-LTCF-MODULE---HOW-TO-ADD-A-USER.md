@@ -22,17 +22,19 @@ The purpose of this guidance document is to assist long-term care facilities (LT
 
    b. **The email address entered must be the same one used to request their SAMS invitation.**
 
-{LTCF_AddUser_Img02.png}
+   ![NHSN Add User Form](https://user-images.githubusercontent.com/17255740/113023550-c21e2280-9153-11eb-8953-d3cf01e22f42.png)
 
 4. Click “Save” to create the user.
 
-{LTCF_AddUser_Img03.png}
+   ![Save Button](https://user-images.githubusercontent.com/17255740/113023661-dcf09700-9153-11eb-8796-60a6f554fd7d.png)
 
 5. Once the user has been created, you must assign user rights by checking the boxes under Long Term Care and click “Save”.
 
    *Rights are assigned based on how much access the NHSN Facility Administrator would like to grant the user *
-{LTCF_AddUser_Img04.png}
-{LTCF_AddUser_Img05.png}
+
+   ![Save User Rights](https://user-images.githubusercontent.com/17255740/113023739-f396ee00-9153-11eb-81b7-f7ba97b5c680.png)
+
+   ![View User Rights](https://user-images.githubusercontent.com/17255740/113023798-090c1800-9154-11eb-8cbd-60edf7c890e1.png)
 
 The newly added user will receive two emails containing instructions to complete SAMS registration and NHSN enrollment. Examples are provided below. * The email address used to register for SAMS must be the same email address as the one entered in step 3. * 
 
@@ -40,18 +42,20 @@ The newly added user will receive two emails containing instructions to complete
    
    * After a new  user is added to an enrolled facility, NHSN will send  the “Welcome to NHSN!” email (screenshot below) that will have instructions for accessing the NHSN Facility/Group Administrator Rules of Behavior.
 
-{LTCF_AddUser_Img06.png}
+   ![Welcome to NHSN sample email](https://user-images.githubusercontent.com/17255740/113023843-15907080-9154-11eb-97f1-ae2125e18393.png)
+
    * Once the newly added user selects the link in the email, they will receive the agreement to review NHSN “Rules of Behavior” (screenshot below): 
 
-{LTCF_AddUser_Img07.png}
+   ![Rules of Behavior](https://user-images.githubusercontent.com/17255740/113023892-22ad5f80-9154-11eb-9860-748a7ccefab9.png)
+
    * After the new user “Agree” to NHSN Rules of Behavior, the user should allow 3 business days to receive the “Invitation to Register with SAMS” from SAMS-no-reply (screenshot below) email:
 
 **The added user must read the email and follow the instructions in its entirety to ensure completion of process to access NHSN.**
 
-{LTCF_AddUser_Img08.png}
+   ![NHSN Invitation to Register](https://user-images.githubusercontent.com/17255740/113023934-2d67f480-9154-11eb-924f-13373670448a.png)
 
 **Important Notes:** 
-If you have specific questions regarding “adding additional users” please submit email to the NHSN Helpdesk: [nhsn@cdc.gov](mailto:nhsn@cdc.gov?subject=Adding Additional Users) with “Adding Additional Users” in the subject line
+If you have specific questions regarding “adding additional users” please submit email to the NHSN Helpdesk: [nhsn@cdc.gov](mailto:nhsn@cdc.gov) with “Adding Additional Users” in the subject line
 
 If assistance is needed with SAMS: [samshelp@cdc.gov](mailto:samshelp@cdc.gov)
 
