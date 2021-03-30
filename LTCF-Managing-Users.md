@@ -6,32 +6,44 @@ _**NHSN Facility Administrator Will Be Leaving Soon**_ - If your facility still 
 ## Reassigning the NHSN Facility Administrator Role
    * From the left navigation bar, you will select _Facility > Facility Info_.
 
-{Image 1}
+   ![NHSN Menu Facility > Facility Info](https://user-images.githubusercontent.com/17255740/113027542-36f35b80-9158-11eb-8711-c67e1bb6ed66.png)
 
    * From the _Edit Facility Information_ screen, go to the _Contact Information_ sections.
 
-{Image 2}
+   ![Contact Information](https://user-images.githubusercontent.com/17255740/113027576-3fe42d00-9158-11eb-8daf-410e4a6de778.png)
 
    * Find “Facility Administrator” on the list and click the “reassign” button on the far right of the screen. You will be asked to find and select an existing user who will be reassigned this role. 
 
-{Image 3}
+   ![Reassign Facility Administrator](https://user-images.githubusercontent.com/17255740/113027603-48d4fe80-9158-11eb-9931-9900cf55b554.png)
 
    * NOTE: The existing user must be assigned as a user with administrative rights. Once selected, remember to save the updated information on the Edit Facility Information page.
 
-{Image 4}
+   ![Save button](https://user-images.githubusercontent.com/17255740/113027678-5d18fb80-9158-11eb-9cd3-cab1a54e0ea9.png)
 
 ## Deactivating Users
 
    * Select _USERS_ on the left navigation bar, select _FIND_, and _FIND_ again on the bottom of the screen. Select the user’s profile and go to _EDIT_. At the USER ACTIVE drop down, toggle to _YES/NO > SAVE_.
 
-{Image 5}
-{Image 6}
-{Image 7}
-{Image 8}
+   Find User:
+
+   ![Find User](https://user-images.githubusercontent.com/17255740/113027735-6c984480-9158-11eb-8213-7ef9ce89df28.png)
+
+   Select User:
+
+   ![Select User](https://user-images.githubusercontent.com/17255740/113027775-76ba4300-9158-11eb-86d9-3c740924f360.png)
+
+   View User:
+
+   ![View User](https://user-images.githubusercontent.com/17255740/113027812-80dc4180-9158-11eb-8dcf-95c1f9bc9a55.png)
+
+   Save after Edit:
+
+   ![Save after Edit](https://user-images.githubusercontent.com/17255740/113027842-89cd1300-9158-11eb-9b0b-3419821bdecf.png)
 
    * **Note: Users cannot be deleted once added to NHSN**.
+---
 
-##NHSN Facility Administrator Has Left, What Do I Do?
+## NHSN Facility Administrator Has Left, What Do I Do?
 
 If your facility is without an NHSN Facility Administrator, please visit https://www.cdc.gov/nhsn/facadmin/index.html to reassign the role to a different user. 
 
