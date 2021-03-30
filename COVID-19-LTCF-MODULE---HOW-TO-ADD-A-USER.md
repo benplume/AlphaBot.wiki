@@ -38,7 +38,7 @@ The purpose of this guidance document is to assist long-term care facilities (LT
 
 The newly added user will receive two emails containing instructions to complete SAMS registration and NHSN enrollment. Examples are provided below. * The email address used to register for SAMS must be the same email address as the one entered in step 3. * 
 
-	Guidance for Email Use for NHSN and SAMS registration can be found here - [https://www.cdc.gov/nhsn/pdfs/ltc/nhsn-sams-registration-email-use.pdf](https://www.cdc.gov/nhsn/pdfs/ltc/nhsn-sams-registration-email-use.pdf).
+   ❖ Guidance for Email Use for NHSN and SAMS registration can be found here - [https://www.cdc.gov/nhsn/pdfs/ltc/nhsn-sams-registration-email-use.pdf](https://www.cdc.gov/nhsn/pdfs/ltc/nhsn-sams-registration-email-use.pdf).
    
    * After a new  user is added to an enrolled facility, NHSN will send  the “Welcome to NHSN!” email (screenshot below) that will have instructions for accessing the NHSN Facility/Group Administrator Rules of Behavior.
 
@@ -54,6 +54,7 @@ The newly added user will receive two emails containing instructions to complete
 
    ![NHSN Invitation to Register](https://user-images.githubusercontent.com/17255740/113023934-2d67f480-9154-11eb-924f-13373670448a.png)
 
+---
 **Important Notes:** 
 If you have specific questions regarding “adding additional users” please submit email to the NHSN Helpdesk: [nhsn@cdc.gov](mailto:nhsn@cdc.gov) with “Adding Additional Users” in the subject line
 
