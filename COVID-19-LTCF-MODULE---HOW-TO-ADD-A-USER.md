@@ -8,7 +8,9 @@ The purpose of this guidance document is to assist long-term care facilities (LT
 ## To Add Users:
 1. The NHSN Facility Administrator will log into SAMS at [https://sams.cdc.gov/](https://sams.cdc.gov/) to access NHSN.
 2. On the left-hand navigation panel of the NHSN homepage, select _**> Users >> Add**_ near the bottom of the screen.
-{LTCF_AddUser_Img01.png}
+
+   ![NHSN Menu: User >> Add](https://user-images.githubusercontent.com/17255740/113020230-643c0b80-9150-11eb-9fda-b613af5419f1.png)
+
 3. When the _**Add User**_ screen appears, complete all the required fields marked with *.
 
    a. **Create a username (ex. first initial and last name - ASmith)**
@@ -16,13 +18,16 @@ The purpose of this guidance document is to assist long-term care facilities (LT
    * **Cannot be an email address**
    * **Cannot contain any special characters (i.e. %, $,&, etc.)**
 
-   * The NHSN User ID is a unique identifier used to identify users in the NHSN application, that is created by the NHSN Facility Administrator. *
-   **b. The email address entered must be the same one used to request their SAMS invitation.
+   ```The NHSN User ID is a unique identifier used to identify users in the NHSN application, that is created by the NHSN Facility Administrator.``` 
+
+   b. **The email address entered must be the same one used to request their SAMS invitation.**
 
 {LTCF_AddUser_Img02.png}
+
 4. Click “Save” to create the user.
 
 {LTCF_AddUser_Img03.png}
+
 5. Once the user has been created, you must assign user rights by checking the boxes under Long Term Care and click “Save”.
 
    *Rights are assigned based on how much access the NHSN Facility Administrator would like to grant the user *
